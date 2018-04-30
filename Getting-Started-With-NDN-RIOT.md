@@ -1,4 +1,6 @@
-To build applications, create an environment using the following commands:
+You can follow the steps below to get started building applications using NDN-RIOT:
+
+Create an environment using the following commands:
 
 mkdir riot
 cd riot
@@ -13,7 +15,3 @@ cp -r ndn-template <YOUR-APP>
 cd <YOUR-APP>
 ... add necessary files ...
 make <FLAGS_REQUIRED>
-
-![test](https://github.com/peurpdapeurp/test-wiki-repo)
-
-![asdf](https://github.com/peurpdapeurp/test-wiki-repo/blob/master/Current%20Tasks%203-27-18.png)
