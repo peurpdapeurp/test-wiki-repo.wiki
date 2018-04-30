@@ -13,3 +13,5 @@ cp -r ndn-template <YOUR-APP>
 cd <YOUR-APP>
 ... add necessary files ...
 make <FLAGS_REQUIRED>
+
+![](https://github.com/peurpdapeurp/test-wiki-repo)
