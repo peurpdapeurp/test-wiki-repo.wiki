@@ -16,9 +16,9 @@ git clone https://github.com/named-data-iot/ndn-riot-examples
 
 cd ndn-riot-examples
 
-cp -r ndn-template <YOUR-APP>
+cp -r ndn-template (YOUR-APP)
 
-cd <YOUR-APP>
+cd (YOUR-APP)
 
 ... add necessary files ...
 
