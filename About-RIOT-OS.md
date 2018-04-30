@@ -1,11 +1,7 @@
-RIOT-OS provides a uniform abstraction of the
-hardware details across multiple constrained platforms with a
-developer-friendly programming interface. It already supports
-a number of popular IoT development boards with the builtin
-drivers for many peripheral IoT sensors, including humidity
-and temperature sensor, light sensor, gas meter, accelerometer,
-etc. [6], that can be used to implement a lot of real-life
-applications.
+Taken from the RIOT-OS website:
+RIOT is a free, open source operating system developed by a grassroots community gathering companies, academia, and hobbyists, distributed all around the world.
+
+RIOT supports most low-power IoT devices and microcontroller architectures (32-bit, 16-bit, 8-bit). RIOT aims to implement all relevant open standards supporting an Internet of Things that is connected, secure, durable & privacy-friendly.
 
 You can find out more about RIOT-OS here:
 https://www.riot-os.org/
