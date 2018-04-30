@@ -22,4 +22,4 @@ cd (YOUR-APP)
 
 ... add necessary files ...
 
-make <FLAGS_REQUIRED>
+make (FLAGS_REQUIRED)
