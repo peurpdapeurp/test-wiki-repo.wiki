@@ -10,7 +10,7 @@ git clone https://github.com/named-data-iot/RIOT
 
 git clone https://github.com/named-data-iot/ndn-riot
 
-Afterwards, you can create RIOT-OS applications based on the template in ndn-riot-examples directory:
+Afterwards, you can create RIOT-OS applications based on the template in the ndn-riot-examples directory:
 
 git clone https://github.com/named-data-iot/ndn-riot-examples
 
