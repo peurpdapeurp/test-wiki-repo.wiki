@@ -1,4 +1,4 @@
-This is NDN-RIOT, the NDN Protocol Stack for RIOT-OS.
+This is NDN-RIOT, the NDN (Named Data Networking) Protocol Stack for RIOT-OS.
 
 NDN-RIOT integrates the core NDN forwarding logic into the RIOT-OS
 kernel and supports NDN communication directly over the IEEE
