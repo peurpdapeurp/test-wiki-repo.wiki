@@ -21,13 +21,13 @@ Afterwards, you can open two terminal windows.
 In the first terminal window, go to the directory .../ndn-riot-examples/ndn-producer and run the following command:
 
 
-make term flash all PORT=tap0
+make term flash PORT=tap0
 
 
 In the second terminal window, go to the directory .../ndn-riot-examples/ndn-consumer and run the following command:
 
 
-make term flash all PORT=tap1
+make term flash PORT=tap1
 
 
 The second window should prompt you to enter an 's' character to send an interest; if you do so, you should see
