@@ -1,4 +1,4 @@
-You can follow the steps below to get started building applications using NDN-RIOT:
+You can follow the steps below to install NDN-RIOT:
 
 Create an environment using the following commands:
 
