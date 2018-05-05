@@ -1,1 +1,0 @@
-Introduction To NDN, RIOT-OS, and NDN-RIOT
