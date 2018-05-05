@@ -7,7 +7,9 @@ First, go to the tapsetup tool directory and run the tool with the following com
 This should output the following:
 
 creating tapbr0
+
 creating tap0
+
 creating tap1
 
 Afterwards, you can open two terminal windows.
