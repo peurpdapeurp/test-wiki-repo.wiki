@@ -1,7 +1,7 @@
 # Overview
 [[About NDN-RIOT]]
 
-[[About NDN (Named Data Networking)]]
+[[About Named Data Networking (NDN)]]
 
 [[About RIOT-OS]]
 
